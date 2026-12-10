@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://CONFIGURE-VITE_SITE_URL.example/sitemap.xml

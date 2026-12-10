@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { @apply bg-white font-sans text-navy antialiased; overflow-x: hidden; }
+  h1, h2, h3, h4 { @apply font-display; text-wrap: balance; }
+  :focus-visible { outline: 3px solid #FFC928; outline-offset: 3px; border-radius: 4px; }
+  .on-light :focus-visible { outline-color: #1677D2; }
+  ::selection { background: #FFC928; color: #101D32; }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .section-y { @apply py-16 sm:py-24; }
+  .hazard { background: repeating-linear-gradient(135deg, #FFC928 0 10px, #101D32 10px 20px); }
+  .blueprint {
+    background-image:
+      linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px);
+    background-size: 36px 36px;
+  }
+  .prose-sst p { @apply mb-4 leading-relaxed text-navy/80; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
